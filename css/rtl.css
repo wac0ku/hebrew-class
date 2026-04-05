@@ -1,0 +1,49 @@
+/* RTL support for Hebrew text */
+[lang="he"],
+.hebrew-text,
+.he {
+  direction: rtl;
+  unicode-bidi: embed;
+  font-family: 'Noto Sans Hebrew', 'Frank Ruhl Libre', 'Arial Hebrew', Arial, sans-serif;
+}
+
+.hebrew-serif {
+  font-family: 'Frank Ruhl Libre', 'Noto Serif Hebrew', serif;
+}
+
+/* RTL input fields */
+input.hebrew-input,
+textarea.hebrew-input {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Noto Sans Hebrew', sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.05em;
+}
+
+/* Large display Hebrew */
+.hebrew-xl {
+  font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 1.1;
+  font-family: 'Frank Ruhl Libre', serif;
+}
+
+.hebrew-lg {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+}
+
+.hebrew-md {
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+/* Nikud (vowel points) visibility toggle */
+.nikud-hidden .nikud {
+  visibility: hidden;
+}
+
+/* Mixed LTR/RTL inline */
+.bidi-text {
+  unicode-bidi: bidi-override;
+}
