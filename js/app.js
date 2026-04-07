@@ -16,6 +16,7 @@ import { vergPage }     from '../modules/grammar/vergangenheit.js';
 import { zukunftPage }  from '../modules/grammar/zukunft.js';
 import { binyanPage }   from '../modules/binyanim/lesson.js';
 import { stufePage }    from '../modules/stufe.js';
+import { readingPage }  from '../modules/reading/lesson.js';
 
 // ---- DOM refs ----
 const pageContent  = document.getElementById('pageContent');
@@ -46,6 +47,8 @@ defineRoute('lektion/praesens',   () => praesensPage());
 defineRoute('lektion/vergangenheit',() => vergPage());
 defineRoute('lektion/zukunft',    () => zukunftPage());
 defineRoute('lektion/binyanim',   () => binyanPage());
+defineRoute('lektion/lesen/:level',({ level }) => readingPage(level));
+defineRoute('lektion/lesen',      () => readingPage('a1'));
 defineRoute('stufe/:level',       ({ level }) => stufePage(level));
 
 // ---- Init ----

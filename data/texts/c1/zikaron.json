@@ -1,0 +1,75 @@
+{
+  "id": "c1_zikaron",
+  "level": "C1",
+  "title": "זִיכָּרוֹן וְזֶהוּת",
+  "titleDe": "Erinnerung und Identität",
+  "topic": "Philosophie & Kultur",
+  "wordCount": 160,
+  "readingTime": 8,
+  "paragraphs": [
+    {
+      "he": "הַזִּיכָּרוֹן הוּא אַחַד הַיְסוֹדוֹת הַמְּרַכְּזִיִּים שֶׁל הַזֶּהוּת הָאֱנוֹשִׁית. בְּלִי זִיכָּרוֹן, אֵין אֲנַחְנוּ יְכוֹלִים לְהַבִּין מִי אֲנַחְנוּ, מֵאַיִן בָּאנוּ וְלָאָן אֲנַחְנוּ הוֹלְכִים.",
+      "de": "Das Gedächtnis ist einer der zentralen Grundsteine der menschlichen Identität. Ohne Erinnerung können wir nicht verstehen, wer wir sind, woher wir kommen und wohin wir gehen.",
+      "words": [
+        {"he": "יְסוֹדוֹת", "de": "Grundsteine / Grundlagen"},
+        {"he": "מְרַכְּזִיִּים", "de": "zentrale (Pl.)"},
+        {"he": "אֱנוֹשִׁית", "de": "menschlich (f.)"},
+        {"he": "מֵאַיִן", "de": "woher"}
+      ]
+    },
+    {
+      "he": "בְּחֶבְרָה הַיִּשְׂרְאֵלִית, הַזִּיכָּרוֹן הַקּוֹלֶקְטִיבִי מְמַלֵּא תַּפְקִיד מִרְכָּזִי. יוֹם הַשּׁוֹאָה, יוֹם הַזִּיכָּרוֹן לַחֲלָלֵי מַעַרְכוֹת יִשְׂרָאֵל — אֵלֶּה אֵינָן רַק תַּאֲרִיכִים בַּלּוּחַ; הֵם אֲבָנֵי פִּינָּה שֶׁל הַמִּכְנֶה הַמְּשׁוּתָּף שֶׁל הָעָם.",
+      "de": "In der israelischen Gesellschaft spielt das kollektive Gedächtnis eine zentrale Rolle. Der Holocaust-Gedenktag, der Gefallenentag — diese sind nicht nur Daten im Kalender; sie sind Ecksteine des gemeinsamen Nenners des Volkes.",
+      "words": [
+        {"he": "קּוֹלֶקְטִיבִי", "de": "kollektiv"},
+        {"he": "מְמַלֵּא תַּפְקִיד", "de": "spielt eine Rolle"},
+        {"he": "אֲבָנֵי פִּינָּה", "de": "Ecksteine"},
+        {"he": "מִכְנֶה מְשׁוּתָּף", "de": "gemeinsamer Nenner"}
+      ]
+    },
+    {
+      "he": "הַפִּילוֹסוֹף פּוֹל רִיקֶר טָעַן כִּי הַנַּרְטִיב הוּא הַכְּלִי שֶׁבּוֹ אֲנַחְנוּ מַעֲנִיקִים מַשְׁמָעוּת לַחֲוָיָה. כְּשֶׁאָדָם מְסַפֵּר אֶת סִיפּוּרוֹ, הוּא אֵינוֹ רַק מְתָאֵר עוֹבְדוֹת — הוּא בּוֹנֶה אֶת עַצְמוֹ מֵחָדָשׁ בְּכָל פַּעַם שֶׁהוּא מְדַבֵּר.",
+      "de": "Der Philosoph Paul Ricœur argumentierte, dass das Narrativ das Werkzeug ist, mit dem wir der Erfahrung Bedeutung verleihen. Wenn ein Mensch seine Geschichte erzählt, beschreibt er nicht nur Fakten — er erschafft sich jedes Mal neu, wenn er spricht.",
+      "words": [
+        {"he": "טָעַן", "de": "argumentierte / behauptete"},
+        {"he": "נַרְטִיב", "de": "Narrativ / Erzählung"},
+        {"he": "מַעֲנִיקִים מַשְׁמָעוּת", "de": "verleihen Bedeutung"},
+        {"he": "חֲוָיָה", "de": "Erfahrung / Erlebnis"},
+        {"he": "מֵחָדָשׁ", "de": "neu / von vorne"}
+      ]
+    },
+    {
+      "he": "בְּעִדָּן הַדִּיגִיטָלִי, כְּשֶׁכָּל תְּמוּנָה נִשְׁמֶרֶת בַּעֲנָן וְכָל אֵיוֶנְט מְתוּעָד, יֵשׁ לָשְׁאֹל: הַאִם הַזִּיכָּרוֹן הַמְּלָאכוּתִי מְחַזֵּק אֶת הַזֶּהוּת, אוֹ שֶׁמָּא הוּא מְדַלֵּל אֶת הַחֲוָיָה הָאֲמִיתִּית?",
+      "de": "Im digitalen Zeitalter, wo jedes Bild in der Cloud gespeichert und jedes Ereignis dokumentiert wird, muss man fragen: Stärkt das künstliche Gedächtnis die Identität, oder verdünnt es vielleicht die echte Erfahrung?",
+      "words": [
+        {"he": "עִדָּן הַדִּיגִיטָלִי", "de": "digitales Zeitalter"},
+        {"he": "עֲנָן", "de": "Wolke / Cloud"},
+        {"he": "מְתוּעָד", "de": "dokumentiert"},
+        {"he": "מְחַזֵּק", "de": "stärkt"},
+        {"he": "מְדַלֵּל", "de": "verdünnt / verwässert"}
+      ]
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "question": "Was ist laut dem Text ein zentraler Grundstein der Identität?",
+      "options": ["Die Sprache", "Das Gedächtnis", "Die Familie", "Die Religion"],
+      "answer": 1
+    },
+    {
+      "question": "Welcher Philosoph wird im Text erwähnt?",
+      "options": ["Kant", "Nietzsche", "Paul Ricœur", "Spinoza"],
+      "answer": 2
+    },
+    {
+      "question": "Was fragt der Text über das digitale Zeitalter?",
+      "options": [
+        "Ob Social Media schädlich ist",
+        "Ob künstliches Gedächtnis die Identität stärkt oder die Erfahrung verdünnt",
+        "Ob Fotos wichtiger als Worte sind",
+        "Ob das Internet das Gedächtnis ersetzt"
+      ],
+      "answer": 1
+    }
+  ]
+}

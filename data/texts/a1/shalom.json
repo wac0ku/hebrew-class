@@ -1,0 +1,64 @@
+{
+  "id": "a1_shalom",
+  "level": "A1",
+  "title": "שָׁלוֹם",
+  "titleDe": "Hallo",
+  "topic": "Begrüßung",
+  "wordCount": 48,
+  "readingTime": 2,
+  "paragraphs": [
+    {
+      "he": "שְׁמִי דָּנִי. אֲנִי גָּר בְּתֵל אָבִיב. אֲנִי בֶּן עֶשְׂרִים וְחָמֵשׁ.",
+      "de": "Mein Name ist Dani. Ich wohne in Tel Aviv. Ich bin fünfundzwanzig Jahre alt.",
+      "words": [
+        {"he": "שְׁמִי", "de": "mein Name"},
+        {"he": "גָּר", "de": "wohne"},
+        {"he": "בֶּן", "de": "Sohn / Jahre alt (m.)"}
+      ]
+    },
+    {
+      "he": "יֵשׁ לִי מִשְׁפָּחָה קְטַנָּה. אַבָּא, אִמָּא, אָח אֶחָד וְאָחוֹת אַחַת.",
+      "de": "Ich habe eine kleine Familie. Vater, Mutter, ein Bruder und eine Schwester.",
+      "words": [
+        {"he": "יֵשׁ לִי", "de": "ich habe"},
+        {"he": "קְטַנָּה", "de": "kleine (f.)"},
+        {"he": "אַחַת", "de": "eine"}
+      ]
+    },
+    {
+      "he": "בַּבֹּקֶר אֲנִי שׁוֹתֶה קָפֶה וְאוֹכֵל לֶחֶם עִם חֶמְאָה. אַחַר כָּךְ אֲנִי הוֹלֵךְ לָעֲבוֹדָה.",
+      "de": "Am Morgen trinke ich Kaffee und esse Brot mit Butter. Danach gehe ich zur Arbeit.",
+      "words": [
+        {"he": "חֶמְאָה", "de": "Butter"},
+        {"he": "אַחַר כָּךְ", "de": "danach"},
+        {"he": "עֲבוֹדָה", "de": "Arbeit"}
+      ]
+    },
+    {
+      "he": "אֲנִי עוֹבֵד בְּחֶבְרַת הַי-טֶק. הָעֲבוֹדָה מְעַנְיֶנֶת וְאֲנִי אוֹהֵב אוֹתָהּ.",
+      "de": "Ich arbeite in einem High-Tech-Unternehmen. Die Arbeit ist interessant und ich liebe sie.",
+      "words": [
+        {"he": "חֶבְרַת הַי-טֶק", "de": "High-Tech-Firma"},
+        {"he": "מְעַנְיֶנֶת", "de": "interessant (f.)"},
+        {"he": "אוֹתָהּ", "de": "sie (Akkusativ)"}
+      ]
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "question": "Wo wohnt Dani?",
+      "options": ["Jerusalem", "Tel Aviv", "Haifa", "Beer Sheva"],
+      "answer": 1
+    },
+    {
+      "question": "Was trinkt er morgens?",
+      "options": ["Tee", "Milch", "Kaffee", "Wasser"],
+      "answer": 2
+    },
+    {
+      "question": "Wo arbeitet Dani?",
+      "options": ["In einer Schule", "In einem Hospital", "In einer High-Tech-Firma", "In einem Markt"],
+      "answer": 2
+    }
+  ]
+}
