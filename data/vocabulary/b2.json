@@ -1,0 +1,482 @@
+[
+  {
+    "id": "b2_001",
+    "hebrew": "בִּכְבוֹד רַב",
+    "transliteration": "bikhvod rav",
+    "german": "mit großem Respekt / Hochachtungsvoll",
+    "example": "סִיַּמְתִּי אֶת הַמִּכְתָּב בְּ'בִּכְבוֹד רַב'.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_002",
+    "hebrew": "לְפִיכָךְ",
+    "transliteration": "lefichach",
+    "german": "daher / deshalb / folglich",
+    "example": "הַחֹק הִשְׁתַּנָּה, לְפִיכָךְ עָלֵינוּ לְעַדְכֵּן אֶת הַנְּהָלִים.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_003",
+    "hebrew": "מִשּׁוּם כָּךְ",
+    "transliteration": "mishum kach",
+    "german": "deswegen / aus diesem Grund",
+    "example": "הָיָה עִיכּוּב, מִשּׁוּם כָּךְ הִגַּעְנוּ מְאוּחָר.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_004",
+    "hebrew": "בְּהֶתְאֵם לְ",
+    "transliteration": "behet'em le",
+    "german": "gemäß / entsprechend",
+    "example": "הַחֶבְרָה פָּעֲלָה בְּהֶתְאֵם לַתַּקְנוֹן.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_005",
+    "hebrew": "בְּמִסְגֶּרֶת",
+    "transliteration": "bemisgeret",
+    "german": "im Rahmen von",
+    "example": "הַפְּרוֹיֶקְט מִתְקַיֵּם בְּמִסְגֶּרֶת תָּכְנִית הַלִּימּוּדִים.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_006",
+    "hebrew": "עַל מְנָת",
+    "transliteration": "al menat",
+    "german": "um zu / damit",
+    "example": "הִגַּעְנוּ מוּקְדָּם עַל מְנָת לְהַבְטִיחַ מָקוֹם.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_007",
+    "hebrew": "בְּמִידָה",
+    "transliteration": "bemida",
+    "german": "in dem Maße / sofern / soweit",
+    "example": "בְּמִידָה וְיִהְיֶה צוֹרֶךְ, נִיצּוֹר קֶשֶׁר.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_008",
+    "hebrew": "נוֹכַח",
+    "transliteration": "nokhaḥ",
+    "german": "angesichts / gegenüber",
+    "example": "נוֹכַח הַמַּצָּב הַקָּשֶׁה, הִחְלַטְנוּ לְדַחּוֹת אֶת הַיְּשִׁיבָה.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_009",
+    "hebrew": "כִּנּוּי",
+    "transliteration": "kinuy",
+    "german": "Bezeichnung / Spitzname / Pronomen",
+    "example": "הַכִּנּוּי שֶׁלּוֹ הָיָה יָדוּעַ בְּכָל הָעִיר.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_010",
+    "hebrew": "הוֹדָעָה",
+    "transliteration": "hoda'a",
+    "german": "Bekanntmachung / Mitteilung / Ankündigung",
+    "example": "פִּרְסְמוּ הוֹדָעָה רְשָׁמִית עַל הַשִּׁינּוּי.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_011",
+    "hebrew": "הַצְהָרָה",
+    "transliteration": "hatzhara",
+    "german": "Erklärung / Deklaration",
+    "example": "הַמַּנְהִיג נָתַן הַצְהָרָה פוּמְבִּית.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_012",
+    "hebrew": "הַחְלָטָה",
+    "transliteration": "haḥlatah",
+    "german": "Entscheidung / Beschluss",
+    "example": "הַהַחְלָטָה הִתְקַבְּלָה בְּרֹב קוֹלוֹת.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_013",
+    "hebrew": "צַו",
+    "transliteration": "tzav",
+    "german": "Erlass / Verfügung / Befehl",
+    "example": "בֵּית הַמִּשְׁפָּט הוֹצִיא צַו מְנִיעָה.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_014",
+    "hebrew": "תַּקְנוֹן",
+    "transliteration": "takanon",
+    "german": "Satzung / Statut / Regelwerk",
+    "example": "יֵשׁ לִקְרֹא אֶת הַתַּקְנוֹן לִפְנֵי הַהִצְטָרְפוּת.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_015",
+    "hebrew": "חֻקָּה",
+    "transliteration": "ḥuka",
+    "german": "Verfassung",
+    "example": "הַחֻקָּה מַגְדִּירָה אֶת זְכֻיּוֹת הָאֶזְרָחִים.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_016",
+    "hebrew": "חֶבְרָה",
+    "transliteration": "ḥevra",
+    "german": "Gesellschaft / Unternehmen / Firma",
+    "example": "הַחֶבְרָה פָּרְסְמָה אֶת דּוּחַ הַשָּׁנָה.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_017",
+    "hebrew": "סְמַכוּת",
+    "transliteration": "smakhut",
+    "german": "Zuständigkeit / Befugnis / Kompetenz",
+    "example": "הַסְּמַכוּת לְהַחְלִיט נִתּוּנָה לַמַּנְהֵל.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_018",
+    "hebrew": "אַחְרָיוּת",
+    "transliteration": "aḥrayut",
+    "german": "Verantwortung / Haftung",
+    "example": "הָאַחְרָיוּת לַתּוֹצָאוֹת מוּטֶלֶת עָלֵינוּ.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_019",
+    "hebrew": "מַשְׁמָעוּת",
+    "transliteration": "mashma'ut",
+    "german": "Bedeutung / Sinn",
+    "example": "לַמִּלָּה הַזֹּאת יֵשׁ מַשְׁמָעוּת עֲמֻקָּה.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_020",
+    "hebrew": "הֶקְשֵׁר",
+    "transliteration": "heksher",
+    "german": "Kontext / Zusammenhang",
+    "example": "חָשׁוּב לְהָבִין אֶת הַמִּלָּה בְּהֶקְשֵׁר נָכוֹן.",
+    "category": "formal"
+  },
+  {
+    "id": "b2_021",
+    "hebrew": "בְּחִירוֹת",
+    "transliteration": "beḥirot",
+    "german": "Wahlen",
+    "example": "הַבְּחִירוֹת לַכְּנֶסֶת יִתְקַיְּמוּ בַּחֹדֶשׁ הַבָּא.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_022",
+    "hebrew": "מֶמְשָׁלָה",
+    "transliteration": "memshala",
+    "german": "Regierung",
+    "example": "הַמֶּמְשָׁלָה הַחְלִיטָה לְהַעֲלוֹת אֶת שְׂכַר הַמִּינִימּוּם.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_023",
+    "hebrew": "כְּנֶסֶת",
+    "transliteration": "knesset",
+    "german": "Knesset (israelisches Parlament)",
+    "example": "הַכְּנֶסֶת הִצְבִּיעָה עַל הַחוֹק בְּרֹב גָּדוֹל.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_024",
+    "hebrew": "שַׂר",
+    "transliteration": "sar",
+    "german": "Minister",
+    "example": "הַשַּׂר הִכְרִיז עַל תָּכְנִית חֲדָשָׁה לְחִינּוּךְ.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_025",
+    "hebrew": "רֹאשׁ מֶמְשָׁלָה",
+    "transliteration": "rosh memshala",
+    "german": "Premierminister / Regierungschef",
+    "example": "רֹאשׁ הַמֶּמְשָׁלָה נָשָׂא נְאוּם בַּכְּנֶסֶת.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_026",
+    "hebrew": "חוֹק",
+    "transliteration": "ḥok",
+    "german": "Gesetz",
+    "example": "הַחוֹק הַחָדָשׁ נִכְנַס לְתֹקֶף מֵהַשָּׁנָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_027",
+    "hebrew": "בֵּית מִשְׁפָּט",
+    "transliteration": "beit mishpat",
+    "german": "Gericht / Gerichtshof",
+    "example": "הַתִּיק הוּעְבַּר לְבֵּית הַמִּשְׁפָּט הָעֶלְיוֹן.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_028",
+    "hebrew": "פְּלִיטִים",
+    "transliteration": "plitim",
+    "german": "Flüchtlinge",
+    "example": "הַמְּדִינָה קָלְטָה אֶלֶף פְּלִיטִים חֲדָשִׁים.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_029",
+    "hebrew": "אֶזְרָחוּת",
+    "transliteration": "ezraḥut",
+    "german": "Staatsbürgerschaft / Staatsbürgerkunde",
+    "example": "הוּא קִיבֵּל אֶזְרָחוּת אַחֲרֵי חָמֵשׁ שָׁנִים.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_030",
+    "hebrew": "כַּלְכָּלָה",
+    "transliteration": "kalkala",
+    "german": "Wirtschaft / Ökonomie",
+    "example": "הַכַּלְכָּלָה צָמְחָה בְּשְׁלֹשָׁה אָחוּז בַּשָּׁנָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_031",
+    "hebrew": "מֵשֶׁק",
+    "transliteration": "meshek",
+    "german": "Volkswirtschaft / Haushalt / Betrieb",
+    "example": "מֵשֶׁק הַבַּיִת נִפְגַּע מֵהָאִינְפְלַצְיָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_032",
+    "hebrew": "תּוֹצֶרֶת",
+    "transliteration": "totzeret",
+    "german": "Produkt / Erzeugnis / Herstellung",
+    "example": "הַסּוּפֶּרְמַרְקֶט מוֹכֵר תּוֹצֶרֶת מְקוֹמִית.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_033",
+    "hebrew": "מַס",
+    "transliteration": "mas",
+    "german": "Steuer / Abgabe",
+    "example": "שִׁלַּמְנוּ מַס הַכְנָסָה גָּבוֹהַּ הַשָּׁנָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_034",
+    "hebrew": "תַּקְצִיב",
+    "transliteration": "taktziv",
+    "german": "Budget / Haushalt",
+    "example": "הַתַּקְצִיב לַחִינּוּךְ גָּדַל בְּעֶשְׂרִים אָחוּז.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_035",
+    "hebrew": "שְׂכַר עֲבוֹדָה",
+    "transliteration": "skhar avoda",
+    "german": "Arbeitslohn / Gehalt",
+    "example": "שְׂכַר הָעֲבוֹדָה הַמִּינִימָלִי עָלָה הַשָּׁנָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_036",
+    "hebrew": "תַּעֲסוּקָה",
+    "transliteration": "ta'asuka",
+    "german": "Beschäftigung / Erwerbstätigkeit",
+    "example": "שִׁיעוּר הַתַּעֲסוּקָה עָלָה לְשִׁמּוֹנִים אָחוּז.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_037",
+    "hebrew": "מַחְאָה",
+    "transliteration": "maḥa",
+    "german": "Protest / Einspruch",
+    "example": "אֶלֶף אֲנָשִׁים יָצְאוּ לְהַפְגָּנַת מַחְאָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_038",
+    "hebrew": "שִׁיוּוּי זְכֻיּוֹת",
+    "transliteration": "shivuy zekhuyot",
+    "german": "Gleichberechtigung / Gleichstellung",
+    "example": "שִׁיוּוּי זְכֻיּוֹת לְנָשִׁים הוּא נוֹשֵׂא מֶרְכָּזִי.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_039",
+    "hebrew": "סְבִיבָה",
+    "transliteration": "sviva",
+    "german": "Umwelt / Umgebung",
+    "example": "שְׁמִירָה עַל הַסְּבִיבָה הִיא אַחֲרָיוּת שֶׁלָּנוּ.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_040",
+    "hebrew": "חִינּוּךְ",
+    "transliteration": "ḥinukh",
+    "german": "Bildung / Erziehung",
+    "example": "הַחִינּוּךְ הוּא הַבָּסִיס לְחֶבְרָה טוֹבָה.",
+    "category": "politik_gesellschaft"
+  },
+  {
+    "id": "b2_041",
+    "hebrew": "מֶחְקָר",
+    "transliteration": "meḥkar",
+    "german": "Forschung / Studie",
+    "example": "הַמֶּחְקָר הֶרְאָה קֶשֶׁר בֵּין תְּזוּנָה לְבְּרִיאוּת.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_042",
+    "hebrew": "נִיסּוּי",
+    "transliteration": "nisuy",
+    "german": "Experiment / Versuch / Test",
+    "example": "עָרַכְנוּ נִיסּוּי בְּמַעְבָּדָה לְבָחוֹן אֶת הַהַשְׁעָרָה.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_043",
+    "hebrew": "מַדְעָן",
+    "transliteration": "mad'an",
+    "german": "Wissenschaftler / Forscher",
+    "example": "הַמַּדְעָן פִּרְסֵם מַאֲמָר בְּכֶתֶב עֵת מְדַעִי.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_044",
+    "hebrew": "טֶכְנוֹלוֹגְיָה",
+    "transliteration": "teknologya",
+    "german": "Technologie",
+    "example": "הַטֶּכְנוֹלוֹגְיָה הַחֲדָשָׁה שִׁינְּתָה אֶת הַחַיִּים.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_045",
+    "hebrew": "מְצִיאוּת מוּגְבֶּרֶת",
+    "transliteration": "metzi'ut mugberet",
+    "german": "Erweiterte Realität / Augmented Reality",
+    "example": "הַמִּשְׂחָק מִשְׁתַּמֵּשׁ בְּמְצִיאוּת מוּגְבֶּרֶת לְחֵוָיָה אֲמִיתִּית.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_046",
+    "hebrew": "בִּינָה מְלָאכוּתִית",
+    "transliteration": "bina melakhutit",
+    "german": "Künstliche Intelligenz",
+    "example": "הַבִּינָה הַמְּלָאכוּתִית מְשַׁפֶּרֶת אֶת אַבְחוּן הַמַּחְלוֹת.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_047",
+    "hebrew": "גְּנֶטִיקָה",
+    "transliteration": "genetika",
+    "german": "Genetik",
+    "example": "הַגְּנֶטִיקָה עוֹזֶרֶת לְהָבִין מַחְלוֹת תּוֹרָשְׁתִּיּוֹת.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_048",
+    "hebrew": "אֵנֶרְגְיָה מִתְחַדֶּשֶׁת",
+    "transliteration": "energya mitḥadeshet",
+    "german": "Erneuerbare Energie",
+    "example": "הַמְּדִינָה מַשְׁקִיעָה בְּאֵנֶרְגְיָה מִתְחַדֶּשֶׁת לְהַפְחָתַת פְּחָמָן.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_049",
+    "hebrew": "שְׁינוּי אַקְלִים",
+    "transliteration": "shinuy aklim",
+    "german": "Klimawandel",
+    "example": "שְׁינוּי הָאַקְלִים מְאַיֵּם עַל מִינִים רַבִּים.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_050",
+    "hebrew": "חִישּׁוּב",
+    "transliteration": "ḥishub",
+    "german": "Berechnung / Computing",
+    "example": "הַמַּחְשֵׁב הַקְּוַנְטִי מְבַצֵּעַ חִישּׁוּבִים מְהִירִים בְּיוֹתֵר.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_051",
+    "hebrew": "אַלְגוֹרִיתְם",
+    "transliteration": "algoritm",
+    "german": "Algorithmus",
+    "example": "הָאַלְגוֹרִיתְם מְמַיֵּן אֶת הַנְּתוּנִים בְּמָהִירוּת.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_052",
+    "hebrew": "נֶטְוֶרְק",
+    "transliteration": "network",
+    "german": "Netzwerk",
+    "example": "הַנֶּטְוֶרְק הַחֶבְרָתִי מְחַבֵּר מִילְיוֹנֵי מִשְׁתַּמְּשִׁים.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_053",
+    "hebrew": "סַיְיבֶּר",
+    "transliteration": "saiber",
+    "german": "Cyber / Cyber-Sicherheit",
+    "example": "הַחֶבְרָה הִשְׁקִיעָה בְּהֲגָנַת סַיְיבֶּר מִפְּנֵי תְּקִיפוֹת.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_054",
+    "hebrew": "חֲדָשָׁנוּת",
+    "transliteration": "ḥadashnut",
+    "german": "Innovation",
+    "example": "חֲדָשָׁנוּת טֶכְנוֹלוֹגִית מְנִיעָה אֶת הַצְּמִיחָה הַכַּלְכָּלִית.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_055",
+    "hebrew": "פַּטֶנְט",
+    "transliteration": "patent",
+    "german": "Patent",
+    "example": "הַמַּדְעָן רָשַׁם פַּטֶנְט עַל הַהַמְצָאָה הַחֲדָשָׁה שֶׁלּוֹ.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_056",
+    "hebrew": "גִּילּוּי",
+    "transliteration": "giluy",
+    "german": "Entdeckung / Fund",
+    "example": "הַגִּילּוּי הַמַּדָּעִי פּוּרְסַם בְּכֶתֶב עֵת בֵּין-לְאוּמִי.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_057",
+    "hebrew": "הַמְצָאָה",
+    "transliteration": "hamtza'a",
+    "german": "Erfindung",
+    "example": "הַמְצָאַת הַדְּפוּס שִׁינְּתָה אֶת הִיסְטוֹרְיַת הָאֱנוֹשׁוּת.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_058",
+    "hebrew": "שִׁיטָה",
+    "transliteration": "shita",
+    "german": "Methode / Verfahren",
+    "example": "הַחוֹקֵר פִּיתֵּחַ שִׁיטָה חֲדָשָׁה לְאַבְחוּן מַהִיר.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_059",
+    "hebrew": "נִתּוּחַ",
+    "transliteration": "nituaḥ",
+    "german": "Analyse / chirurgische Operation",
+    "example": "נִתּוּחַ הַנְּתוּנִים הֶרְאָה מִגְמָה חִיּוּבִית.",
+    "category": "wissenschaft"
+  },
+  {
+    "id": "b2_060",
+    "hebrew": "תּוֹצָאָה",
+    "transliteration": "totza'a",
+    "german": "Ergebnis / Resultat",
+    "example": "תּוֹצְאוֹת הַנִּיסּוּי אִישְּׁרוּ אֶת הַהַשְׁעָרָה.",
+    "category": "wissenschaft"
+  }
+]

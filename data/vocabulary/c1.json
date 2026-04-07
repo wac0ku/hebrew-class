@@ -1,0 +1,482 @@
+[
+  {
+    "id": "c1_001",
+    "hebrew": "לִשְׁבּוֹר אֶת הַקֶּרַח",
+    "transliteration": "lishbor et ha-kerach",
+    "german": "das Eis brechen",
+    "example": "הוא סיפר בדיחה כדי לשבור את הקרח.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_002",
+    "hebrew": "לִנְגֹּעַ בְּלֵב",
+    "transliteration": "lingoa be-lev",
+    "german": "zu Herzen gehen",
+    "example": "הסיפור שלה נגע בלב כל הקהל.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_003",
+    "hebrew": "בְּרֶגַע הָאַחֲרוֹן",
+    "transliteration": "be-rega ha-acharon",
+    "german": "in letzter Minute",
+    "example": "הוא הגיע ברגע האחרון לפני שהדלת נסגרה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_004",
+    "hebrew": "מֵהַלֵּב",
+    "transliteration": "me-ha-lev",
+    "german": "von Herzen",
+    "example": "אני מאחל לך מהלב הצלחה רבה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_005",
+    "hebrew": "בְּכָל הַכּוֹחַ",
+    "transliteration": "be-chol ha-koach",
+    "german": "mit aller Kraft",
+    "example": "היא נאבקה בכל הכוח למען חלומותיה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_006",
+    "hebrew": "עֵין בְּעֵין",
+    "transliteration": "ayin be-ayin",
+    "german": "Auge in Auge / einer Meinung sein",
+    "example": "אנחנו רואים עין בעין בכל הנושאים.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_007",
+    "hebrew": "יָד בְּיָד",
+    "transliteration": "yad be-yad",
+    "german": "Hand in Hand",
+    "example": "הם הלכו יד ביד לאורך החוף.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_008",
+    "hebrew": "לְאַבֵּד אֶת הָרֹאשׁ",
+    "transliteration": "le-abed et ha-rosh",
+    "german": "den Kopf verlieren",
+    "example": "בלחץ גדול הוא איבד את הראש לגמרי.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_009",
+    "hebrew": "כָּל הַכָּבוֹד",
+    "transliteration": "kol ha-kavod",
+    "german": "Hut ab / Respekt / Bravo",
+    "example": "כל הכבוד על ההישג המדהים שלך!",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_010",
+    "hebrew": "חָבָל",
+    "transliteration": "chaval",
+    "german": "schade",
+    "example": "חבל שלא יכולת לבוא לחגיגה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_011",
+    "hebrew": "כְּלוֹמַר",
+    "transliteration": "klo-mar",
+    "german": "das heißt / also",
+    "example": "הוא עייף, כלומר הוא צריך לישון.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_012",
+    "hebrew": "בְּקִצּוּר",
+    "transliteration": "be-kitzur",
+    "german": "kurz gesagt / in Kürze",
+    "example": "בקיצור, הפרויקט לא הצליח.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_013",
+    "hebrew": "לְמַעַן הָאֱמֶת",
+    "transliteration": "le-maan ha-emet",
+    "german": "ehrlich gesagt / um die Wahrheit zu sagen",
+    "example": "למען האמת, לא ציפיתי לתוצאה הזו.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_014",
+    "hebrew": "לֹא עָלֵינוּ",
+    "transliteration": "lo aleinu",
+    "german": "Gott behüte / das treffe uns nicht",
+    "example": "לא עלינו שיקרה לנו דבר כזה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_015",
+    "hebrew": "בְּטַח",
+    "transliteration": "betach",
+    "german": "sicher / natürlich / klar",
+    "example": "בטח שאני אבוא לחתונה שלך!",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_016",
+    "hebrew": "דַּוְקָא",
+    "transliteration": "davka",
+    "german": "ausgerechnet / gerade / trotzdem",
+    "example": "דווקא היום שכחתי את המטריה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_017",
+    "hebrew": "בִּדְיוּק",
+    "transliteration": "bi-diyuk",
+    "german": "genau / exakt",
+    "example": "זה בדיוק מה שרציתי להגיד.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_018",
+    "hebrew": "חַס וְשָׁלוֹם",
+    "transliteration": "chas ve-shalom",
+    "german": "Gott bewahre / um Himmels willen",
+    "example": "חס ושלום שנאמר דבר כזה!",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_019",
+    "hebrew": "יְהִי רָצוֹן",
+    "transliteration": "yehi ratzon",
+    "german": "möge es so sein / möge es Gottes Wille sein",
+    "example": "יהי רצון שתהיה לנו שנה טובה.",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_020",
+    "hebrew": "מַזָּל טוֹב",
+    "transliteration": "mazal tov",
+    "german": "Glückwunsch / Herzlichen Glückwunsch",
+    "example": "מזל טוב על הנישואין שלכם!",
+    "category": "idiome"
+  },
+  {
+    "id": "c1_021",
+    "hebrew": "סַבָּבָה",
+    "transliteration": "sababa",
+    "german": "alles gut / cool / prima",
+    "example": "הכל סבבה, אל תדאג.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_022",
+    "hebrew": "אֵין בַּעְיָה",
+    "transliteration": "ein baya",
+    "german": "kein Problem / kein Ding",
+    "example": "אין בעיה, אני אעזור לך בשמחה.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_023",
+    "hebrew": "מַגְנִיב",
+    "transliteration": "magniv",
+    "german": "cool / toll / klasse",
+    "example": "הסרט הזה ממש מגניב!",
+    "category": "slang"
+  },
+  {
+    "id": "c1_024",
+    "hebrew": "כֵּיף",
+    "transliteration": "keif",
+    "german": "Spaß / schön / toll",
+    "example": "היה כיף גדול במסיבה אתמול.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_025",
+    "hebrew": "פְּרַייֶר",
+    "transliteration": "frayer",
+    "german": "Trottel / Naivling / jemand der sich ausnutzen lässt",
+    "example": "אל תהיה פריייר, תבקש את המחיר הנכון.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_026",
+    "hebrew": "אַחְלָה",
+    "transliteration": "achla",
+    "german": "super / klasse / ausgezeichnet",
+    "example": "האוכל כאן אחלה, ממש טעים!",
+    "category": "slang"
+  },
+  {
+    "id": "c1_027",
+    "hebrew": "וָאלָה",
+    "transliteration": "walla",
+    "german": "echt? / wow / wirklich (Ausdruck der Überraschung)",
+    "example": "וואלה, לא ידעתי שהוא כבר נשוי!",
+    "category": "slang"
+  },
+  {
+    "id": "c1_028",
+    "hebrew": "מַמָּשׁ",
+    "transliteration": "mamash",
+    "german": "wirklich / sehr / echt",
+    "example": "הספר הזה ממש מעניין.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_029",
+    "hebrew": "בְּגָדוֹל",
+    "transliteration": "be-gadol",
+    "german": "groß / toll / im großen Stil",
+    "example": "הם חגגו את הניצחון בגדול.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_030",
+    "hebrew": "יַלְלָה",
+    "transliteration": "yalla",
+    "german": "komm schon / los / auf geht's",
+    "example": "יאללה, מהרו, אנחנו מאחרים!",
+    "category": "slang"
+  },
+  {
+    "id": "c1_031",
+    "hebrew": "עֲנָק",
+    "transliteration": "anak",
+    "german": "riesig / mega / gigantisch",
+    "example": "הייתה לו הצלחה ענק בתחרות.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_032",
+    "hebrew": "אִין-סוֹף",
+    "transliteration": "ein-sof",
+    "german": "endlos / unendlich viel / ohne Ende",
+    "example": "יש לה אין-סוף אנרגיה לעבודה.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_033",
+    "hebrew": "פַּדָּן",
+    "transliteration": "padan",
+    "german": "Streber / Pedant / jemand der übertrieben pingelig ist",
+    "example": "הוא פדן גמור – בודק כל מילה פעמיים.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_034",
+    "hebrew": "נּוּ",
+    "transliteration": "nu",
+    "german": "na? / na und? / gut dann (Aufforderung oder Ungeduld)",
+    "example": "נו, מה אתה חושב על ההצעה?",
+    "category": "slang"
+  },
+  {
+    "id": "c1_035",
+    "hebrew": "חַבֶּרֶה",
+    "transliteration": "chavera",
+    "german": "Typen / Leute / die Crew / die Gang",
+    "example": "כל החברה יצאה לים בסוף השבוע.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_036",
+    "hebrew": "עֲסָק בִּישׁ",
+    "transliteration": "esek bish",
+    "german": "eine schlechte Sache / üble Geschichte / Mist",
+    "example": "זה עסק ביש – אנחנו מפסידים כסף.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_037",
+    "hebrew": "לְחַפֵּר",
+    "transliteration": "le-chaper",
+    "german": "nerven / penetrant bohren / jemanden löchern",
+    "example": "תפסיק לחפר לי עם אותה שאלה!",
+    "category": "slang"
+  },
+  {
+    "id": "c1_038",
+    "hebrew": "בָּלַגָּן",
+    "transliteration": "balagan",
+    "german": "Chaos / Durcheinander / Unordnung",
+    "example": "הבלאגן בחדר שלו הוא בלתי נסבל.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_039",
+    "hebrew": "דּוּגְמָן",
+    "transliteration": "dugman",
+    "german": "Modell / Vorbild / Muster (auch: Model als Beruf)",
+    "example": "הוא דוגמן מצליח בתעשיית האופנה.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_040",
+    "hebrew": "זְבֶּנְג",
+    "transliteration": "zbeng",
+    "german": "Knall / Schlag / Bumm (Lautmalerei für einen harten Aufprall)",
+    "example": "הוא נפל – זבנג – ישר על הרצפה.",
+    "category": "slang"
+  },
+  {
+    "id": "c1_041",
+    "hebrew": "מְשׁוֹרֵר",
+    "transliteration": "meshoer",
+    "german": "Dichter / Poet",
+    "example": "ביאליק היה משורר לאומי גדול.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_042",
+    "hebrew": "יְצִירָה",
+    "transliteration": "yetzira",
+    "german": "Werk / Schöpfung / kreative Arbeit",
+    "example": "היצירה הזו היא פסגת אמנותו.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_043",
+    "hebrew": "שִׁירָה",
+    "transliteration": "shira",
+    "german": "Dichtung / Lyrik / Poesie",
+    "example": "השירה העברית עשירה בדימויים יפים.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_044",
+    "hebrew": "פְּרוֹזָה",
+    "transliteration": "proza",
+    "german": "Prosa / erzählende Literatur",
+    "example": "הוא כותב פרוזה, לא שירה.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_045",
+    "hebrew": "רוֹמָן",
+    "transliteration": "roman",
+    "german": "Roman / epischer Erzähltext",
+    "example": "הרומן הזה תורגם לעשרים שפות.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_046",
+    "hebrew": "עָלִילָה",
+    "transliteration": "alila",
+    "german": "Handlung / Plot / Erzählstrang",
+    "example": "העלילה של הספר מסובכת ומרתקת.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_047",
+    "hebrew": "דְּמוּת",
+    "transliteration": "demut",
+    "german": "Figur / Gestalt / literarische Charaktergestalt",
+    "example": "הדמות הראשית עוברת שינוי גדול.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_048",
+    "hebrew": "סֵמֶל",
+    "transliteration": "semel",
+    "german": "Symbol / sinnbildliche Bedeutung",
+    "example": "הנר הוא סמל לאור בחושך.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_049",
+    "hebrew": "מֶטָפוֹרָה",
+    "transliteration": "metafora",
+    "german": "Metapher / bildlicher Ausdruck",
+    "example": "המשורר השתמש במטפורה של הים לתאר את הנשמה.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_050",
+    "hebrew": "חֲלוֹם",
+    "transliteration": "chalom",
+    "german": "Traum / Wunsch / Vision",
+    "example": "חלומו של הגיבור הוא לחזור לארצו.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_051",
+    "hebrew": "גְּאֻלָּה",
+    "transliteration": "geula",
+    "german": "Erlösung / Befreiung / Redemption",
+    "example": "הגאולה היא נושא מרכזי בספרות העברית.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_052",
+    "hebrew": "נְשָׁמָה",
+    "transliteration": "neshama",
+    "german": "Seele / innerstes Wesen",
+    "example": "השיר נוגע בנשמה של כל קורא.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_053",
+    "hebrew": "זִיכָּרוֹן",
+    "transliteration": "zikaron",
+    "german": "Erinnerung / Gedächtnis / Andenken",
+    "example": "הזיכרון של ילדותו מלא צבעים וריחות.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_054",
+    "hebrew": "שׁוֹרֶשׁ",
+    "transliteration": "shoresh",
+    "german": "Wurzel / Herkunft / Ursprung",
+    "example": "הוא חיפש את שורשיו במסע לאירופה.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_055",
+    "hebrew": "יְרֻשָּׁה",
+    "transliteration": "yerusha",
+    "german": "Erbe / Erbschaft / kulturelles Vermächtnis",
+    "example": "הספרות היא ירושה תרבותית לדורות הבאים.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_056",
+    "hebrew": "כְּמִיהָה",
+    "transliteration": "kemiya",
+    "german": "Sehnsucht / tiefes Verlangen",
+    "example": "הכמיהה לעבר ניכרת בכל שורה.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_057",
+    "hebrew": "גַּעְגּוּעִים",
+    "transliteration": "gaaguim",
+    "german": "Heimweh / Sehnsucht / Vermissen",
+    "example": "געגועיו לבית ילדותו ממלאים את שיריו.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_058",
+    "hebrew": "הִתְגַּלּוּת",
+    "transliteration": "hitgalut",
+    "german": "Offenbarung / Enthüllung / Epiphanie",
+    "example": "ההתגלות בסוף הספר הפתיעה את כל הקוראים.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_059",
+    "hebrew": "נִצְחִיּוּת",
+    "transliteration": "nitzchiyut",
+    "german": "Ewigkeit / Unvergänglichkeit",
+    "example": "האמן חיפש נצחיות ביצירותיו.",
+    "category": "literarisch"
+  },
+  {
+    "id": "c1_060",
+    "hebrew": "בְּרֵאשִׁית",
+    "transliteration": "be-reshit",
+    "german": "Im Anfang / Genesis / am Ursprung",
+    "example": "בראשית ברא אלוהים את השמים ואת הארץ.",
+    "category": "literarisch"
+  }
+]

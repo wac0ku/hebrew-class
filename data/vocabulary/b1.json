@@ -1,0 +1,642 @@
+[
+  {
+    "id": "b1_001",
+    "hebrew": "רוֹפֵא",
+    "transliteration": "rofé",
+    "german": "Arzt",
+    "example": "הָרוֹפֵא בּוֹדֵק אֶת הַחוֹלֶה.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_002",
+    "hebrew": "אָחוֹת",
+    "transliteration": "achót",
+    "german": "Krankenschwester",
+    "example": "הָאָחוֹת נוֹתֶנֶת לַחוֹלֶה תְּרוּפָה.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_003",
+    "hebrew": "מוֹרֶה",
+    "transliteration": "moré",
+    "german": "Lehrer",
+    "example": "הַמּוֹרֶה מְלַמֵּד עִבְרִית בַּכִּיתָּה.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_004",
+    "hebrew": "מְהַנְדֵּס",
+    "transliteration": "mehandes",
+    "german": "Ingenieur",
+    "example": "הַמְּהַנְדֵּס מְתַכְנֵן גֶּשֶׁר חָדָשׁ.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_005",
+    "hebrew": "עוֹרֵךְ דִּין",
+    "transliteration": "orech din",
+    "german": "Anwalt",
+    "example": "עוֹרֵךְ הַדִּין מְגַן עַל לְקוֹחוֹתָיו.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_006",
+    "hebrew": "שׁוֹטֵר",
+    "transliteration": "shotér",
+    "german": "Polizist",
+    "example": "הַשּׁוֹטֵר עוֹמֵד בְּפִנַּת הָרְחוֹב.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_007",
+    "hebrew": "שֶׁף",
+    "transliteration": "shef",
+    "german": "Koch",
+    "example": "הַשֶּׁף מְבַשֵּׁל אֹכֶל טָעִים בַּמִּטְבָּח.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_008",
+    "hebrew": "נַהַג",
+    "transliteration": "nahág",
+    "german": "Fahrer",
+    "example": "הַנַּהַג נוֹסֵעַ מַהֵר בַּכְּבִישׁ.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_009",
+    "hebrew": "מְנַהֵל",
+    "transliteration": "menahél",
+    "german": "Manager",
+    "example": "הַמְּנַהֵל מוֹבִיל אֶת הַצֶּוֶת.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_010",
+    "hebrew": "סוֹפֵר",
+    "transliteration": "sofér",
+    "german": "Schriftsteller",
+    "example": "הַסּוֹפֵר כּוֹתֵב סֵפֶר חָדָשׁ.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_011",
+    "hebrew": "אוּמָן",
+    "transliteration": "umán",
+    "german": "Künstler",
+    "example": "הָאוּמָן מְצַיֵּר תְּמוּנוֹת יָפוֹת.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_012",
+    "hebrew": "מוּסִיקַאי",
+    "transliteration": "musikái",
+    "german": "Musiker",
+    "example": "הַמּוּסִיקַאי מְנַגֵּן בַּגִּיטָרָה.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_013",
+    "hebrew": "כַּלְכָּלָן",
+    "transliteration": "kalkalán",
+    "german": "Ökonom",
+    "example": "הַכַּלְכָּלָן מְנַתֵּחַ אֶת הַשּׁוּק.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_014",
+    "hebrew": "מַדְעָן",
+    "transliteration": "mad'án",
+    "german": "Wissenschaftler",
+    "example": "הַמַּדְעָן עוֹרֵךְ נִסּוּיִים בַּמַּעְבָּדָה.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_015",
+    "hebrew": "פּוֹלִיטִיקַאי",
+    "transliteration": "politikái",
+    "german": "Politiker",
+    "example": "הַפּוֹלִיטִיקַאי נוֹשֵׂא נְאוּם בַּכְּנֶסֶת.",
+    "category": "berufe"
+  },
+  {
+    "id": "b1_016",
+    "hebrew": "בֵּית חוֹלִים",
+    "transliteration": "beit cholim",
+    "german": "Krankenhaus",
+    "example": "הֵם הֶעֱבִירוּ אוֹתוֹ לְבֵּית חוֹלִים.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_017",
+    "hebrew": "תְּרוּפָה",
+    "transliteration": "trufá",
+    "german": "Medikament",
+    "example": "הָרוֹפֵא כָּתַב לִי מִרְשָׁם לִתְרוּפָה.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_018",
+    "hebrew": "מַחֲלָה",
+    "transliteration": "machalá",
+    "german": "Krankheit",
+    "example": "הַמַּחֲלָה הַזּוֹ מִתְפַּשֶּׁטֶת מַהֵר.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_019",
+    "hebrew": "כְּאֵב רֹאשׁ",
+    "transliteration": "ke'ev rosh",
+    "german": "Kopfschmerzen",
+    "example": "יֵשׁ לִי כְּאֵב רֹאשׁ חָזָק הַיּוֹם.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_020",
+    "hebrew": "חוֹם",
+    "transliteration": "chom",
+    "german": "Fieber",
+    "example": "הַיֶּלֶד חוֹלֶה וְיֵשׁ לוֹ חוֹם גָּבוֹהַּ.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_021",
+    "hebrew": "הַצְטַנְּנוּת",
+    "transliteration": "hitstannut",
+    "german": "Erkältung",
+    "example": "קָנִיתִי תְּרוּפָה לְהַצְטַנְּנוּת בַּבֵּית מִרְקַחַת.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_022",
+    "hebrew": "נִיתּוּחַ",
+    "transliteration": "nitúach",
+    "german": "Operation",
+    "example": "הַנִּיתּוּחַ הִצְלִיחַ וְהַמְּנֻתָּח מַרְגִּישׁ טוֹב.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_023",
+    "hebrew": "תּוֹר",
+    "transliteration": "tor",
+    "german": "Termin",
+    "example": "קָבַעְתִּי תּוֹר אֵצֶל הָרוֹפֵא לַשָּׁבוּעַ הַבָּא.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_024",
+    "hebrew": "אַמְבּוּלַנְס",
+    "transliteration": "ambulans",
+    "german": "Krankenwagen",
+    "example": "הָאַמְבּוּלַנְס הִגִּיעַ תּוֹךְ דַּקּוֹת.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_025",
+    "hebrew": "בָּרִיא",
+    "transliteration": "barí",
+    "german": "Gesund",
+    "example": "אֲנִי מַרְגִּישׁ בָּרִיא לְגַמְרֵי הַיּוֹם.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_026",
+    "hebrew": "חוֹלֶה",
+    "transliteration": "cholé",
+    "german": "Krank",
+    "example": "הִיא חוֹלָה וְנִשְׁאֶרֶת בַּבַּיִת.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_027",
+    "hebrew": "כּוֹאֵב",
+    "transliteration": "ko'év",
+    "german": "Es tut weh",
+    "example": "הָרֶגֶל שֶׁלִּי כּוֹאֶבֶת מְאוֹד.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_028",
+    "hebrew": "לְהַרְגִּישׁ",
+    "transliteration": "lehargish",
+    "german": "Sich fühlen",
+    "example": "אֵיךְ אַתָּה מַרְגִּישׁ הַיּוֹם?",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_029",
+    "hebrew": "חֵרוּם",
+    "transliteration": "cherum",
+    "german": "Notfall",
+    "example": "זֶה מַצַּב חֵרוּם, צְרִיךְ לְהַתְקַשֵּׁר לְמַגֵּן דָּוִד.",
+    "category": "gesundheit"
+  },
+  {
+    "id": "b1_030",
+    "hebrew": "מַלּוֹן",
+    "transliteration": "malón",
+    "german": "Hotel",
+    "example": "הַזַּמְנוּ חֶדֶר בְּמַלּוֹן יָפֶה לְיַד הַיָּם.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_031",
+    "hebrew": "תַּיָּר",
+    "transliteration": "tayár",
+    "german": "Tourist",
+    "example": "הַתַּיָּר מְצַלֵּם אֶת הָעִיר הָעַתִּיקָה.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_032",
+    "hebrew": "חֶדֶר",
+    "transliteration": "chéder",
+    "german": "Zimmer",
+    "example": "הַחֶדֶר בַּמַּלּוֹן גָּדוֹל וְנוֹחַ.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_033",
+    "hebrew": "הַזְמָנָה",
+    "transliteration": "hazmaná",
+    "german": "Reservierung",
+    "example": "עָשִׂיתִי הַזְמָנָה לְמֶסְעָדָה לְמָחָר בַּלַּיְלָה.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_034",
+    "hebrew": "מַפָּה",
+    "transliteration": "mapá",
+    "german": "Karte / Landkarte",
+    "example": "בִּדְקוּ אֶת הַמַּפָּה כְּדֵי לְמָצוֹא אֶת הַדֶּרֶךְ.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_035",
+    "hebrew": "מוּזֵיאוֹן",
+    "transliteration": "muzéon",
+    "german": "Museum",
+    "example": "בִּיקַרְנוּ בַּמּוּזֵיאוֹן הַיִּשְׂרְאֵלִי בִּירוּשָׁלַיִם.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_036",
+    "hebrew": "חוֹף הַיָּם",
+    "transliteration": "chof hayam",
+    "german": "Strand",
+    "example": "בַּקַּיִץ אֲנַחְנוּ אוֹהֲבִים לָשֶׁבֶת בְּחוֹף הַיָּם.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_037",
+    "hebrew": "מִדְבָּר",
+    "transliteration": "midbár",
+    "german": "Wüste",
+    "example": "הַנֶּגֶב הוּא מִדְבָּר בְּדָרוֹם יִשְׂרָאֵל.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_038",
+    "hebrew": "הָרִים",
+    "transliteration": "harim",
+    "german": "Berge",
+    "example": "אֲנַחְנוּ טָיַלְנוּ בֶּהָרִים שְׁלוֹשָׁה יָמִים.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_039",
+    "hebrew": "כְּפָר",
+    "transliteration": "kfar",
+    "german": "Dorf",
+    "example": "הַכְּפָר הַקָּטָן שָׁקֵט וְיָפֶה.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_040",
+    "hebrew": "גֶּשֶׁם",
+    "transliteration": "géshern",
+    "german": "Regen",
+    "example": "הַגֶּשֶׁם יָרַד כָּל הַלַּיְלָה.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_041",
+    "hebrew": "שֶׁמֶשׁ",
+    "transliteration": "shémesh",
+    "german": "Sonne",
+    "example": "הַשֶּׁמֶשׁ זוֹרַחַת חָזָק בְּאוּגוּסְט.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_042",
+    "hebrew": "קַיִץ",
+    "transliteration": "káyits",
+    "german": "Sommer",
+    "example": "בַּקַּיִץ חַם מְאוֹד בְּתֵל אָבִיב.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_043",
+    "hebrew": "חֹרֶף",
+    "transliteration": "chóref",
+    "german": "Winter",
+    "example": "בַּחֹרֶף יוֹרֵד שֶׁלֶג בִּירוּשָׁלַיִם.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_044",
+    "hebrew": "טִיּוּל",
+    "transliteration": "tiyúl",
+    "german": "Ausflug / Reise",
+    "example": "יָצָאנוּ לְטִיּוּל בַּגָּלִיל הַשָּׁבוּעַ.",
+    "category": "reisen"
+  },
+  {
+    "id": "b1_045",
+    "hebrew": "חֵרוּת",
+    "transliteration": "cherút",
+    "german": "Freiheit",
+    "example": "הַחֵרוּת הִיא עֵרֶךְ חָשׁוּב בְּחֶבְרָה דֵּמוֹקְרָטִית.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_046",
+    "hebrew": "שִׁיוִיוֹן",
+    "transliteration": "shivyon",
+    "german": "Gleichheit",
+    "example": "אֲנַחְנוּ נִלְחָמִים לְמַעַן שִׁיוִיוֹן זְכֻיּוֹת.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_047",
+    "hebrew": "אַהֲבָה",
+    "transliteration": "ahaváh",
+    "german": "Liebe",
+    "example": "הָאַהֲבָה בֵּין הַחֲבֵרִים חֲשׁוּבָה מְאוֹד.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_048",
+    "hebrew": "תִּקְוָה",
+    "transliteration": "tikváh",
+    "german": "Hoffnung",
+    "example": "יֵשׁ לִי תִּקְוָה שֶׁהַמַּצָּב יִשְׁתַּפֵּר.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_049",
+    "hebrew": "אֱמוּנָה",
+    "transliteration": "emuná",
+    "german": "Glaube / Vertrauen",
+    "example": "הָאֱמוּנָה נוֹתֶנֶת לוֹ כֹּחַ בִּזְמַן קָשֶׁה.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_050",
+    "hebrew": "שָׁלוֹם",
+    "transliteration": "shalom",
+    "german": "Frieden",
+    "example": "אֲנַחְנוּ מְקַוִּים לְשָׁלוֹם בָּאֵזוֹר.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_051",
+    "hebrew": "צֶדֶק",
+    "transliteration": "tsédek",
+    "german": "Gerechtigkeit",
+    "example": "הַצֶּדֶק חָשׁוּב לְכָל חֶבְרָה.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_052",
+    "hebrew": "כָּבוֹד",
+    "transliteration": "kavód",
+    "german": "Ehre / Respekt",
+    "example": "צָרִיךְ לְהַרְאוֹת כָּבוֹד לַזְּקֵנִים.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_053",
+    "hebrew": "עֲנָוָה",
+    "transliteration": "anaváh",
+    "german": "Bescheidenheit",
+    "example": "הָעֲנָוָה הִיא מִדָּה טוֹבָה.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_054",
+    "hebrew": "אַחְדוּת",
+    "transliteration": "achdút",
+    "german": "Einheit",
+    "example": "הָאַחְדוּת מַחְזֶקֶת אֶת הָעָם.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_055",
+    "hebrew": "קְהִלָּה",
+    "transliteration": "kehilá",
+    "german": "Gemeinschaft",
+    "example": "הַקְּהִלָּה הַיְּהוּדִית כָּאן קְטַנָּה אֲבָל חֲזָקָה.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_056",
+    "hebrew": "זְהוּת",
+    "transliteration": "zehút",
+    "german": "Identität",
+    "example": "הַזְּהוּת הַתַּרְבּוּתִית חָשׁוּבָה לִי מְאוֹד.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_057",
+    "hebrew": "תַּרְבּוּת",
+    "transliteration": "tarbút",
+    "german": "Kultur",
+    "example": "יִשְׂרָאֵל הִיא מְדִינָה עִם תַּרְבּוּת עֲשִׁירָה.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_058",
+    "hebrew": "הִיסְטוֹרְיָה",
+    "transliteration": "historya",
+    "german": "Geschichte",
+    "example": "לָמַדְנוּ אֶת הִיסְטוֹרְיַת הָעָם הַיְּהוּדִי.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_059",
+    "hebrew": "עָתִיד",
+    "transliteration": "atid",
+    "german": "Zukunft",
+    "example": "אֲנַחְנוּ בּוֹנִים עָתִיד טוֹב יוֹתֵר.",
+    "category": "abstrakta"
+  },
+  {
+    "id": "b1_060",
+    "hebrew": "כִּי",
+    "transliteration": "ki",
+    "german": "weil / dass",
+    "example": "אֲנִי שָׂמֵחַ כִּי הִגַּעְתָּ.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_061",
+    "hebrew": "כַּאֲשֶׁר",
+    "transliteration": "ka'asher",
+    "german": "als / wenn",
+    "example": "כַּאֲשֶׁר הָיִיתִי יֶלֶד, גַּרְתִּי בְּחֵיפָה.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_062",
+    "hebrew": "אֲבָל",
+    "transliteration": "aval",
+    "german": "aber",
+    "example": "רָצִיתִי לָבוֹא, אֲבָל לֹא יָכֹלְתִּי.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_063",
+    "hebrew": "אַף עַל פִּי כֵן",
+    "transliteration": "af al pi chen",
+    "german": "trotzdem",
+    "example": "הָיָה קַר, אַף עַל פִּי כֵן יָצָאנוּ לְטַיֵּל.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_064",
+    "hebrew": "לָכֵן",
+    "transliteration": "lachen",
+    "german": "deshalb",
+    "example": "הָיִיתִי עָיֵף, לָכֵן הָלַכְתִּי לִישׁוֹן מַוְקֵּר.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_065",
+    "hebrew": "בִּגְלַל",
+    "transliteration": "biglal",
+    "german": "wegen",
+    "example": "בִּגְלַל הַגֶּשֶׁם נִשְׁאַרְנוּ בַּבַּיִת.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_066",
+    "hebrew": "כְּדֵי",
+    "transliteration": "kedéi",
+    "german": "um zu",
+    "example": "לָמַדְתִּי עִבְרִית כְּדֵי לְדַבֵּר עִם הַמִּשְׁפָּחָה.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_067",
+    "hebrew": "לַמְרוֹת",
+    "transliteration": "lamrot",
+    "german": "obwohl",
+    "example": "הָלַכְנוּ לַחוֹף לַמְרוֹת הַקּוֹר.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_068",
+    "hebrew": "אוֹ",
+    "transliteration": "o",
+    "german": "oder",
+    "example": "תִּרְצֶה קָפֶה אוֹ תֵּה?",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_069",
+    "hebrew": "וְגַם",
+    "transliteration": "vegam",
+    "german": "und auch",
+    "example": "הִיא דּוֹבֶרֶת עִבְרִית וְגַם עֲרָבִית.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_070",
+    "hebrew": "גַּם כֵּן",
+    "transliteration": "gam ken",
+    "german": "ebenfalls",
+    "example": "אֲנִי גַּם כֵּן רוֹצֶה לָבוֹא לַמְּסִיבָּה.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_071",
+    "hebrew": "בְּמִיוּחַד",
+    "transliteration": "bemiuchad",
+    "german": "besonders",
+    "example": "אֲנִי אוֹהֵב אֹכֶל יִשְׂרְאֵלִי, בְּמִיוּחַד חוּמוּס.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_072",
+    "hebrew": "בְּסוֹף",
+    "transliteration": "besof",
+    "german": "schließlich",
+    "example": "בְּסוֹף הַיּוֹם הוּא קִבֵּל אֶת הַהַחְלָטָה.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_073",
+    "hebrew": "בַּהַתְחָלָה",
+    "transliteration": "bahat'chalá",
+    "german": "am Anfang",
+    "example": "בַּהַתְחָלָה הָיָה קָשֶׁה, אֲבָל אַחַר כָּךְ הִצְלַחְתִּי.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_074",
+    "hebrew": "לְאַחַר מִכֵּן",
+    "transliteration": "le'achar michen",
+    "german": "danach",
+    "example": "אָכַלְנוּ, וּלְאַחַר מִכֵּן הָלַכְנוּ לַקּוֹלְנוֹעַ.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_075",
+    "hebrew": "קֹדֶם כֹּל",
+    "transliteration": "kodem kol",
+    "german": "zunächst",
+    "example": "קֹדֶם כֹּל צָרִיךְ לְהָבִין אֶת הַבְּעָיָה.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_076",
+    "hebrew": "בְּנוֹסַף",
+    "transliteration": "benosaf",
+    "german": "außerdem",
+    "example": "בְּנוֹסַף לְכָךְ, יֵשׁ לָנוּ עוֹד בְּעָיָה.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_077",
+    "hebrew": "לְסִיכּוּם",
+    "transliteration": "lesikum",
+    "german": "zusammenfassend",
+    "example": "לְסִיכּוּם, הַפְּרוֹיֶקְט הָיָה מוּצְלָח מְאוֹד.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_078",
+    "hebrew": "בְּעוֹד",
+    "transliteration": "be'od",
+    "german": "während",
+    "example": "בְּעוֹד הוּא לָמַד, הִיא בִּישְּׁלָה אֹכֶל.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_079",
+    "hebrew": "אִם כֵּן",
+    "transliteration": "im ken",
+    "german": "wenn ja / also",
+    "example": "אִם כֵּן, נִתְחִיל אֶת הַפְּגִישָׁה עַכְשָׁו.",
+    "category": "satzverbinder"
+  },
+  {
+    "id": "b1_080",
+    "hebrew": "רוֹפֵא",
+    "transliteration": "rofé",
+    "german": "Arzt",
+    "example": "הָרוֹפֵא בְּבֵית הַחוֹלִים עוֹבֵד שָׁעוֹת אֲרֻכּוֹת.",
+    "category": "gesundheit"
+  }
+]
