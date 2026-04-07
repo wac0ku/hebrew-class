@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude / AI tooling
+.claude/
+.claude-flow/
+.mcp.json
+superpowers/
+
+# Leftover shell artifacts (Windows git-bash quirk)
+stufePage*
+{const*
+
+# Build output (if added later)
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
