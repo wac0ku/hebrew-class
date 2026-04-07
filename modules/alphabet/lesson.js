@@ -42,6 +42,7 @@ export async function alphabetPage() {
     <button class="tab-btn" data-tab="kennen" style="padding:0.5rem 1.25rem;border:none;background:none;cursor:pointer;font-weight:600;font-size:0.9rem;border-bottom:3px solid var(--color-primary);color:var(--color-primary);margin-bottom:-2px">1. Kennenlernen</button>
     <button class="tab-btn" data-tab="ueben" style="padding:0.5rem 1.25rem;border:none;background:none;cursor:pointer;font-weight:600;font-size:0.9rem;border-bottom:3px solid transparent;color:var(--color-text-2);margin-bottom:-2px">2. Üben</button>
     <button class="tab-btn" data-tab="sofit" style="padding:0.5rem 1.25rem;border:none;background:none;cursor:pointer;font-weight:600;font-size:0.9rem;border-bottom:3px solid transparent;color:var(--color-text-2);margin-bottom:-2px">3. Sofit</button>
+    <button class="tab-btn" data-tab="schreiben" style="padding:0.5rem 1.25rem;border:none;background:none;cursor:pointer;font-weight:600;font-size:0.9rem;border-bottom:3px solid transparent;color:var(--color-text-2);margin-bottom:-2px">4. Schreiben ✍️</button>
   </div>
 
   <!-- TAB 1 -->
@@ -102,6 +103,15 @@ export async function alphabetPage() {
     </button>
     <div id="finishMsg" style="margin-top:1rem"></div>
   </div>
+
+  <!-- TAB 4 -->
+  <div id="tab-schreiben" style="display:none">
+    <div class="grammar-block" style="margin-bottom:1.5rem">
+      <h3>Buchstaben nachzeichnen ✍️</h3>
+      <p>Zeichne jeden Buchstaben nach. Das graue Vorbild zeigt dir die Form — versuche, es so genau wie möglich nachzuzeichnen. Klicke <strong>Weiter</strong> wenn du fertig bist.</p>
+    </div>
+    <div id="tracingMount" style="max-width:480px;margin:0 auto"></div>
+  </div>
 </div>
 
 <script type="module">
@@ -114,13 +124,14 @@ setTimeout(async () => {
   const standard = letters.filter(l => l.category === 'standard');
 
   // ---- Tab switching ----
+  let tracingStarted = false;
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.tab-btn').forEach(b => {
         b.style.borderBottomColor = 'transparent';
         b.style.color = 'var(--color-text-2)';
       });
-      ['tab-kennen','tab-ueben','tab-sofit'].forEach(id => {
+      ['tab-kennen','tab-ueben','tab-sofit','tab-schreiben'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.style.display = 'none';
       });
@@ -129,6 +140,17 @@ setTimeout(async () => {
       const target = document.getElementById('tab-' + btn.dataset.tab);
       if (target) target.style.display = 'block';
       if (btn.dataset.tab === 'ueben') startPractice();
+      if (btn.dataset.tab === 'schreiben' && !tracingStarted) {
+        tracingStarted = true;
+        import('/js/tracing.js').then(({ createTracingLesson }) => {
+          const mount = document.getElementById('tracingMount');
+          if (!mount) return;
+          createTracingLesson(mount, standard, () => {
+            mount.innerHTML += '<div class="feedback-bar correct" style="margin-top:1.5rem"><span>🏆</span>'
+              + '<div><strong>Alle Buchstaben gezeichnet!</strong> Sehr gut gemacht.</div></div>';
+          });
+        });
+      }
     });
   });
 
